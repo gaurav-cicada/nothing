@@ -1,0 +1,410 @@
+{
+  "date": "2026-06-10",
+  "data": {
+    "HINDZINC": {
+      "equity_token": 364545,
+      "futures": [],
+      "options": {}
+    },
+    "CGPOWER": {
+      "equity_token": 194561,
+      "futures": [],
+      "options": {}
+    },
+    "TCS": {
+      "equity_token": 2953217,
+      "futures": [],
+      "options": {}
+    },
+    "TATAELXSI": {
+      "equity_token": 873217,
+      "futures": [],
+      "options": {}
+    },
+    "PNBHOUSING": {
+      "equity_token": 4840449,
+      "futures": [],
+      "options": {}
+    },
+    "EXIDEIND": {
+      "equity_token": 173057,
+      "futures": [],
+      "options": {}
+    },
+    "COALINDIA": {
+      "equity_token": 5215745,
+      "futures": [],
+      "options": {}
+    },
+    "ADANIPOWER": {
+      "equity_token": 4451329,
+      "futures": [],
+      "options": {}
+    },
+    "AUROPHARMA": {
+      "equity_token": 70401,
+      "futures": [],
+      "options": {}
+    },
+    "BAJAJ-AUTO": {
+      "equity_token": 4267265,
+      "futures": [],
+      "options": {}
+    },
+    "TVSMOTOR": {
+      "equity_token": 2170625,
+      "futures": [],
+      "options": {}
+    },
+    "ANGELONE": {
+      "equity_token": 82945,
+      "futures": [],
+      "options": {}
+    },
+    "TECHM": {
+      "equity_token": 3465729,
+      "futures": [],
+      "options": {}
+    },
+    "CROMPTON": {
+      "equity_token": 4376065,
+      "futures": [],
+      "options": {}
+    },
+    "HINDALCO": {
+      "equity_token": 348929,
+      "futures": [],
+      "options": {}
+    },
+    "HCLTECH": {
+      "equity_token": 1850625,
+      "futures": [],
+      "options": {}
+    },
+    "BHARTIARTL": {
+      "equity_token": 2714625,
+      "futures": [],
+      "options": {}
+    },
+    "DALBHARAT": {
+      "equity_token": 2067201,
+      "futures": [],
+      "options": {}
+    },
+    "BHEL": {
+      "equity_token": 112129,
+      "futures": [],
+      "options": {}
+    },
+    "MARICO": {
+      "equity_token": 1041153,
+      "futures": [],
+      "options": {}
+    },
+    "GODREJPROP": {
+      "equity_token": 4576001,
+      "futures": [],
+      "options": {}
+    },
+    "NATIONALUM": {
+      "equity_token": 1629185,
+      "futures": [],
+      "options": {}
+    },
+    "ONGC": {
+      "equity_token": 633601,
+      "futures": [],
+      "options": {}
+    },
+    "TATAPOWER": {
+      "equity_token": 877057,
+      "futures": [],
+      "options": {}
+    },
+    "PPLPHARMA": {
+      "equity_token": 2962177,
+      "futures": [],
+      "options": {}
+    },
+    "BRITANNIA": {
+      "equity_token": 140033,
+      "futures": [],
+      "options": {}
+    },
+    "FORTIS": {
+      "equity_token": 3735553,
+      "futures": [],
+      "options": {}
+    },
+    "RECLTD": {
+      "equity_token": 3930881,
+      "futures": [],
+      "options": {}
+    },
+    "COLPAL": {
+      "equity_token": 3876097,
+      "futures": [],
+      "options": {}
+    },
+    "ICICIGI": {
+      "equity_token": 5573121,
+      "futures": [],
+      "options": {}
+    },
+    "MPHASIS": {
+      "equity_token": 1152769,
+      "futures": [],
+      "options": {}
+    },
+    "TORNTPHARM": {
+      "equity_token": 900609,
+      "futures": [],
+      "options": {}
+    },
+    "MAZDOCK": {
+      "equity_token": 130305,
+      "futures": [],
+      "options": {}
+    },
+    "MFSL": {
+      "equity_token": 548353,
+      "futures": [],
+      "options": {}
+    },
+    "HUDCO": {
+      "equity_token": 5331201,
+      "futures": [],
+      "options": {}
+    },
+    "PIIND": {
+      "equity_token": 6191105,
+      "futures": [],
+      "options": {}
+    },
+    "JINDALSTEL": {
+      "equity_token": 1723649,
+      "futures": [],
+      "options": {}
+    },
+    "JSWSTEEL": {
+      "equity_token": 3001089,
+      "futures": [],
+      "options": {}
+    },
+    "TATATECH": {
+      "equity_token": 5195009,
+      "futures": [],
+      "options": {}
+    },
+    "BANDHANBNK": {
+      "equity_token": 579329,
+      "futures": [],
+      "options": {}
+    },
+    "HAVELLS": {
+      "equity_token": 2513665,
+      "futures": [],
+      "options": {}
+    },
+    "TATASTEEL": {
+      "equity_token": 895745,
+      "futures": [],
+      "options": {}
+    },
+    "HDFCLIFE": {
+      "equity_token": 119553,
+      "futures": [],
+      "options": {}
+    },
+    "LAURUSLABS": {
+      "equity_token": 4923905,
+      "futures": [],
+      "options": {}
+    },
+    "PERSISTENT": {
+      "equity_token": 4701441,
+      "futures": [],
+      "options": {}
+    },
+    "KPITTECH": {
+      "equity_token": 2478849,
+      "futures": [],
+      "options": {}
+    },
+    "ABB": {
+      "equity_token": 3329,
+      "futures": [],
+      "options": {}
+    },
+    "DIXON": {
+      "equity_token": 5552641,
+      "futures": [],
+      "options": {}
+    },
+    "BANKBARODA": {
+      "equity_token": 1195009,
+      "futures": [],
+      "options": {}
+    },
+    "POWERGRID": {
+      "equity_token": 3834113,
+      "futures": [],
+      "options": {}
+    },
+    "ITC": {
+      "equity_token": 424961,
+      "futures": [],
+      "options": {}
+    },
+    "TIINDIA": {
+      "equity_token": 79873,
+      "futures": [],
+      "options": {}
+    },
+    "ETERNAL": {
+      "equity_token": 1304833,
+      "futures": [],
+      "options": {}
+    },
+    "GLENMARK": {
+      "equity_token": 1895937,
+      "futures": [],
+      "options": {}
+    },
+    "SOLARINDS": {
+      "equity_token": 3412993,
+      "futures": [],
+      "options": {}
+    },
+    "PAYTM": {
+      "equity_token": 1716481,
+      "futures": [],
+      "options": {}
+    },
+    "NAUKRI": {
+      "equity_token": 3520257,
+      "futures": [],
+      "options": {}
+    },
+    "KALYANKJIL": {
+      "equity_token": 756481,
+      "futures": [],
+      "options": {}
+    },
+    "PRESTIGE": {
+      "equity_token": 5197313,
+      "futures": [],
+      "options": {}
+    },
+    "FEDERALBNK": {
+      "equity_token": 261889,
+      "futures": [],
+      "options": {}
+    },
+    "AXISBANK": {
+      "equity_token": 1510401,
+      "futures": [],
+      "options": {}
+    },
+    "CUMMINSIND": {
+      "equity_token": 486657,
+      "futures": [],
+      "options": {}
+    },
+    "OIL": {
+      "equity_token": 4464129,
+      "futures": [],
+      "options": {}
+    },
+    "BOSCHLTD": {
+      "equity_token": 558337,
+      "futures": [],
+      "options": {}
+    },
+    "HINDPETRO": {
+      "equity_token": 359937,
+      "futures": [],
+      "options": {}
+    },
+    "EICHERMOT": {
+      "equity_token": 232961,
+      "futures": [],
+      "options": {}
+    },
+    "RVNL": {
+      "equity_token": 2445313,
+      "futures": [],
+      "options": {}
+    },
+    "IIFL": {
+      "equity_token": 3023105,
+      "futures": [],
+      "options": {}
+    },
+    "MCX": {
+      "equity_token": 7982337,
+      "futures": [],
+      "options": {}
+    },
+    "HDFCAMC": {
+      "equity_token": 1086465,
+      "futures": [],
+      "options": {}
+    },
+    "ASTRAL": {
+      "equity_token": 3691009,
+      "futures": [],
+      "options": {}
+    },
+    "MAXHEALTH": {
+      "equity_token": 5728513,
+      "futures": [],
+      "options": {}
+    },
+    "NBCC": {
+      "equity_token": 8042241,
+      "futures": [],
+      "options": {}
+    },
+    "GMRAIRPORT": {
+      "equity_token": 3463169,
+      "futures": [],
+      "options": {}
+    },
+    "ICICIPRULI": {
+      "equity_token": 4774913,
+      "futures": [],
+      "options": {}
+    },
+    "LTF": {
+      "equity_token": 6386689,
+      "futures": [],
+      "options": {}
+    },
+    "BIOCON": {
+      "equity_token": 2911489,
+      "futures": [],
+      "options": {}
+    },
+    "INDIANB": {
+      "equity_token": 3663105,
+      "futures": [],
+      "options": {}
+    },
+    "MANAPPURAM": {
+      "equity_token": 4879617,
+      "futures": [],
+      "options": {}
+    },
+    "ASHOKLEY": {
+      "equity_token": 54273,
+      "futures": [],
+      "options": {}
+    },
+    "SIEMENS": {
+      "equity_token": 806401,
+      "futures": [],
+      "options": {}
+    }
+  }
+}
